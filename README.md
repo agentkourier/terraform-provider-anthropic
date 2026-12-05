@@ -1,5 +1,13 @@
 # Anthropic Terraform Provider
 
+> [!IMPORTANT]
+> **This is a fork, not the Anthropic provider.** It exists only to export the provider's constructor (the
+> `xpprovider` package) for [provider-claude-managed-agents](https://github.com/agentkourier/provider-claude-managed-agents),
+> a Crossplane provider generated with Upjet. It changes nothing else, is not published to the Terraform Registry,
+> and is not an Anthropic product. For Terraform, use
+> [`anthropics/terraform-provider-anthropic`](https://github.com/anthropics/terraform-provider-anthropic).
+> Tags are `vX.Y.Z-xp.N`: upstream's `vX.Y.Z` plus this package.
+
 > [!NOTE]
 > **Public beta.** This provider is beta pre-release software, provided under your agreement with Anthropic, such as the [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms), and the Beta Services section of the [Service Specific Terms](https://www.anthropic.com/legal/service-specific-terms).
 >
